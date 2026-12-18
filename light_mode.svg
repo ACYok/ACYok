@@ -14,26 +14,47 @@ size-adjust: 109%;
 text, tspan {white-space: pre;}
 </style>
 <rect width="1020px" height="550px" fill="#f6f8fa" rx="15" />
-<text x="15" y="100" fill="#24292f" class="ascii">
-<tspan x="15" y="100">:::,::,,,:,,,,,,,,'',,'''''',,,,,,::::</tspan>
-<tspan x="15" y="120">:::::::::,!+;_:"_^___:_::^!;,,,,,:::::</tspan>
-<tspan x="15" y="140">________:,*}!rr[r;*!;cl?+!i&gt;,:_:::____</tspan>
-<tspan x="15" y="160">^^^~^~___:;&gt;!i1j]r/c)oko]!?^:_"~^^~~"^</tspan>
-<tspan x="15" y="180">;;;;;;;^^;;:_;,!vkrIo/"_;_~^;^^^^^^;^^</tspan>
-<tspan x="15" y="200">!!!!!!!!!*!";;,*)]+cJ?;^;_^*;;;;;;;;;;</tspan>
-<tspan x="15" y="220">&gt;&gt;&gt;******?cjhInIL[LvcJ]zC]|v&lt;!*!!!!!!!</tspan>
-<tspan x="15" y="240">//++///+/+L@@@@M@@@@M@@@M@o|++++++//++</tspan>
-<tspan x="15" y="260">+++rrrr?|?&gt;X@MOoU@@@Zd#@@@)*/rrrrr+//&lt;</tspan>
-<tspan x="15" y="280">XUUXXXUXiIZ8@B.?);^,)i'8@MX%Xhwakkkkko</tspan>
-<tspan x="15" y="300">MMMMMMM@M+-;Z@^     `' O@@IC8@MMMMMMMM</tspan>
-<tspan x="15" y="320">MMMMM@@dr`  `#X .```','dU;  `!XMMM@MMM</tspan>
-<tspan x="15" y="340">MMM@Mh&lt;`   `.;],,!&gt;^,```. ```  ;rYo&amp;MM</tspan>
-<tspan x="15" y="360">MMOI;` .:-`  `',`-',.``   ,``` .``-i@M</tspan>
-<tspan x="15" y="380">M0^` ``';```   `,;_;,`   ';''_` -,- J@</tspan>
-<tspan x="15" y="400">Md`, ,^_^!J.'`   .*`   `'`_c;:~:',,:X@</tspan>
-<tspan x="15" y="420">Md_:,,!YUM&amp;. ',` ````','  +@OoZdpaXMMM</tspan>
-<tspan x="15" y="440">BBd[vo&amp;8880l```',:':,`  `,1MM#p#0BM08B</tspan>
-<tspan x="15" y="460">M#)c+pM80OOddO;  `!,   .'.,!*kdO#8888&amp;</tspan>
+<text x="15" y="102" fill="#24292f" class="ascii" font-size="8px">
+<tspan x="15" y="102">                                                                            </tspan>
+<tspan x="15" y="111">                                                                            </tspan>
+<tspan x="15" y="120">                                 `.',,::,,,'.                               </tspan>
+<tspan x="15" y="129">                             `.:^^"^^^^^^^^^^^:'`                           </tspan>
+<tspan x="15" y="138">                 `.     `.':^;^^^*;^^^^!^^^^^^^^^^;,',,.` `,'`              </tspan>
+<tspan x="15" y="147">                   `` `.::!!*zr;!;*!*;^;!;^!^!r?)(!;^;!,','.-               </tspan>
+<tspan x="15" y="156">                  ` ,'::_;;;/iCIc;!!!c**;^!!LxY|?*;^^^^;;;_^,`              </tspan>
+<tspan x="15" y="165">                 .'.:^^IIIYxoZnxz^^??rrr|r!?ctkIzvzjII^^(;:;'               </tspan>
+<tspan x="15" y="174">                 '-';^;x]jL?]rao*;crrrrr(r?;{pUvi?1tLv*;;+;;:               </tspan>
+<tspan x="15" y="183">                  ,;!!L!llLr;*omuLrIrrrrIl?Idmpx|?Lr&lt;?v!;l!:                </tspan>
+<tspan x="15" y="192">                  '^^&gt;Lx/rviCk1jCrvarrrLowrvIoZmakovixv+^*;                 </tspan>
+<tspan x="15" y="201">                 `:^^;*(LLlLr!;?rrok)rr{kkjrc;!&gt;(??cr/!^^^;                 </tspan>
+<tspan x="15" y="210">                ."^^^^^^^;- !^r(looZzrrooowlr(;;`_;^^^^^^^;".               </tspan>
+<tspan x="15" y="219">               ,!!^^^^^^!.  'irLkookCrraoookLrL~  ';^^^^^^^^^;`             </tspan>
+<tspan x="15" y="228">               ,!^^^^^^;*"..&gt;rrrfkkkLrrLIkokirr&gt;.;/!;^^^^^^!r^`             </tspan>
+<tspan x="15" y="237">              `^;;^!*rL*(c_/lLrrr?irrrrrrci?rrvlr!Lxr;!^^;*!*^`             </tspan>
+<tspan x="15" y="246">              `*x?lzl]CzxzitlzxL(cvilLvvvL((LtzllillzL}L?*?zl+,             </tspan>
+<tspan x="15" y="255">             '*LllliJY]lJl[zlllllliIilll1txlixliutllzxllilzzii!             </tspan>
+<tspan x="15" y="264">             :!)xxjwWXkm#Jiik$lllYklilll]iiltXiltzilxQZilllltz?'            </tspan>
+<tspan x="15" y="273">              .;iik@@@@@B8B@@BO&amp;@@BB@OXW@WzX@@Bd0@8X1@@@Uilxc*-             </tspan>
+<tspan x="15" y="282">              `:_?B@@@@@@@@@B@@@@@@@@@@@@@@@@@@@@@@@@@@@@8iC?:              </tspan>
+<tspan x="15" y="291">                  o@@BBB@BBBa(B@@@@@@@@@@@@BX@@@@@@BBBBBB#*'                </tspan>
+<tspan x="15" y="300">                  `$@@@B@IBB0o?]B@BBB@@@@@w!uBB@X@@@BBBB@;                  </tspan>
+<tspan x="15" y="309">                   ,@@@@@Z*oB?zajl#BB@@@X]wXo@Z[|@@@B@@@X                   </tspan>
+<tspan x="15" y="318">                   'B@@@QMOZUZZZ$8$@#BdomdXXdOXaCB@@@@@@'                   </tspan>
+<tspan x="15" y="327">           ``     'ZB@@@B+*,.&lt;L(:oz!'^Y;;!^??~`,!@@@@@@Br                   </tspan>
+<tspan x="15" y="336">          `_~,`  .&gt;a@@@@@!  'c$d; `'.  `  J#$k  *LI@@@@BO_                  </tspan>
+<tspan x="15" y="345">           `-:^;`.rB@@8B@l ,':;^` `..     "ct+,' `B@@@@@Wx'                 </tspan>
+<tspan x="15" y="354">             `^`.-';LpBB@@* `     `'' `     `.`  Z@@@@@@Bx!.                </tspan>
+<tspan x="15" y="363">             `    `..'rBB@8`        ```'.       ,B@$#BB@B;   ```            </tspan>
+<tspan x="15" y="372">            `     ``...kBB@C.   ``  ```:` '++``~`$#kjvUU:'      `           </tspan>
+<tspan x="15" y="381">            ,         :^8##x`^_``` .`   -``:!"r  OmCkZ`,          `.        </tspan>
+<tspan x="15" y="390">            ,       `,lcYmOa .**_,.     `,^;;; `_ox|nd           '.`.'      </tspan>
+<tspan x="15" y="399">       ``' '`      `' :U&gt;LCd` '!*^r!oxu?r^!!, '`     ;:       `.`     '```  </tspan>
+<tspan x="15" y="408">     `   `;,      `'   r lkLr, -^!?(cCx&lt;o*_.``'`,`     ''````,` ```   -,^;_,</tspan>
+<tspan x="15" y="417"> ._:,''.`;^`     .'    .` ;ZZv! `^*^_,'`      .-`        ';^ ``^`  `'|;_,`` </tspan>
+<tspan x="15" y="426">'_;^'"`  ;"",` `;`      _^` ,,,``     ``,,::,,`          `__    ,    `_,   '</tspan>
+<tspan x="15" y="435">.^`  '   ;""""*',       `,,`     `'_^^"/r_'..`.-.`      ._"_    ;,     ,;,` </tspan>
+<tspan x="15" y="444">:   '    ^""^* ',      ,    `.',!";;!!*(*;_,_',,'^,''..'&gt;!!;`   ;^:     '^^_</tspan>
+<tspan x="15" y="453">`  `;  `,;*^&gt;:  ":-     ```-':!&lt;!!&gt;l;^^^&lt;^;_.           ;^;/^^_,!^^_     ."^</tspan>
 </text>
 <text x="390" y="30" fill="#24292f"><tspan x="390" y="30">jiangfeng@yok -------------------------------------------------</tspan><tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">ChangSha,China</tspan><tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Role</tspan><tspan>:</tspan><tspan class="cc"> ................................. </tspan><tspan class="value">全栈开发 · AI 应用工程化</tspan><tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">21 years, 5 months, 4 days</tspan><tspan x="390" y="110" class="cc">.</tspan><tspan x="390" y="130">- Activity ----------------------------------------------------</tspan><tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Streak</tspan><tspan>:</tspan><tspan class="cc"> ..................................... </tspan><tspan class="value">5 days (best 5)</tspan><tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Peak Hours</tspan><tspan>:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">15:00-19:00 (56% of commits)</tspan><tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Active Days</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">34 days, 9.7 commits/day</tspan><tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Last 30 Days</tspan><tspan>:</tspan><tspan class="cc"> ................................... </tspan><tspan class="value">214 commits</tspan><tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Last Commit</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">2026-12-18 15:48 (ACYok)</tspan><tspan x="390" y="250" class="cc">.</tspan><tspan x="390" y="270">- Languages ---------------------------------------------------</tspan><tspan x="390" y="290" class="cc">. </tspan><tspan class="key">By Code</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">Vue 41%, Python 25%, JavaScript 17%</tspan><tspan x="390" y="310" class="cc">. </tspan><tspan class="key">By Repo</tspan><tspan>:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">HTML x3, JavaScript x3, Python x3, Vue x2</tspan><tspan x="390" y="330" class="cc">.</tspan><tspan x="390" y="350">- Contact -----------------------------------------------------</tspan><tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Website</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">www.jiangyijiu.cn</tspan><tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Email</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">15580719875@163.com</tspan><tspan x="390" y="410" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan>:</tspan><tspan class="cc"> ............................................... </tspan><tspan class="value">ACYok</tspan><tspan x="390" y="430" class="cc">. </tspan><tspan class="key">CSDN</tspan><tspan>:</tspan><tspan class="cc"> ................................................ </tspan><tspan class="value">yok714</tspan><tspan x="390" y="450" class="cc">.</tspan><tspan x="390" y="470">- GitHub Stats ------------------------------------------------</tspan><tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan>:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">11</tspan><tspan> | </tspan><tspan class="key">Stars</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">0</tspan><tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Commits</tspan><tspan>:</tspan><tspan class="cc"> ....... </tspan><tspan class="value">331</tspan><tspan> | </tspan><tspan class="key">Followers</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">0</tspan><tspan x="390" y="530" class="cc">. </tspan><tspan class="key">Forks</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">0</tspan><tspan> | </tspan><tspan class="key">Following</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">0</tspan></text>
 </svg>
