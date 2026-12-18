@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1020px" height="550px" font-size="16px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill: #ffa657;}
+.value {fill: #a5d6ff;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1020px" height="550px" fill="#161b22" rx="15" />
+<text x="15" y="100" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="100">pbbddbdOdddOOOOOOO$$OO###88#OOOOOddbpU</tspan>
+<tspan x="15" y="120">UUUpppbdbOo{kUpXXXUUUUUpdZokOdOOddbpUU</tspan>
+<tspan x="15" y="140">UUUUUUUUUdC+oxzrzwIowL)z{o?jObUUUUUUUU</tspan>
+<tspan x="15" y="160">ZZXXXXXUUbajo?&lt;&gt;r[YLv;;;rozZUXXXXXXXXX</tspan>
+<tspan x="15" y="180">kkkaaawZZwabXwOoc;x*!YXXaUXZkZZZZZZwZZ</tspan>
+<tspan x="15" y="200">oooooooooIoXkkOIvr{vriaZkUXIkkkkkkkkkk</tspan>
+<tspan x="15" y="220">uuuCIIIIIiL&gt;;!&gt;*crccvrr?*rlcfIIIoooIII</tspan>
+<tspan x="15" y="240">YY}{1YY{Y}c    `    `   ` ;l}}}}}}YY{}</tspan>
+<tspan x="15" y="260">}{}x[zzzlij~ `,!_   ^,'   vIY[zzzx{Y1f</tspan>
+<tspan x="15" y="280">_____"__?!^- `0ivaXOv?#' `":~;^;;;;;;;</tspan>
+<tspan x="15" y="300">``````` `}8k^ ZMM@@@M$@,  !*'  ```````</tspan>
+<tspan x="15" y="320">`````  ,zM@@M'"M&amp;MMM#d8::w@@Mo~``  ```</tspan>
+<tspan x="15" y="340">``` `;fMM@MM&amp;orddojZO&amp;MM8@MMM@@kJ+!```</tspan>
+<tspan x="15" y="360">``,*kM@0U8&amp;@@M#OM8#d0MMM@MdMMM@0MM8? `</tspan>
+<tspan x="15" y="380">`.ZM@Q&amp;#oMMM@@@MdkXkOMMM@8k8$XM@8d8@r </tspan>
+<tspan x="15" y="400">`:MO@dXUZor0$M@@@&amp;IM@@@M$MXvkUXU$ddU~ </tspan>
+<tspan x="15" y="420">`,UbOdo+:``&amp;@#OB@MMB&amp;#d8@@{ ,!^,:;_```</tspan>
+<tspan x="15" y="440">``,rc!`'-'.)MMM#OU#pOM@@MO&lt;``':'.``.-`</tspan>
+<tspan x="15" y="460">`'vv}:`'.,,::,w@@MoO@@@080dII;,,''-''.</tspan>
+</text>
+<text x="390" y="30" fill="#c9d1d9"><tspan x="390" y="30">jiangfeng@yok -------------------------------------------------</tspan><tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">ChangSha,China</tspan><tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Role</tspan><tspan>:</tspan><tspan class="cc"> ................................. </tspan><tspan class="value">全栈开发 · AI 应用工程化</tspan><tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">21 years, 5 months, 4 days</tspan><tspan x="390" y="110" class="cc">.</tspan><tspan x="390" y="130">- Activity ----------------------------------------------------</tspan><tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Streak</tspan><tspan>:</tspan><tspan class="cc"> ..................................... </tspan><tspan class="value">4 days (best 4)</tspan><tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Peak Hours</tspan><tspan>:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">15:00-19:00 (56% of commits)</tspan><tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Active Days</tspan><tspan>:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">33 days, 10.0 commits/day</tspan><tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Last 30 Days</tspan><tspan>:</tspan><tspan class="cc"> ................................... </tspan><tspan class="value">213 commits</tspan><tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Last Commit</tspan><tspan>:</tspan><tspan class="cc"> ..................... </tspan><tspan class="value">2026-12-17 16:19 (yok-vue)</tspan><tspan x="390" y="250" class="cc">.</tspan><tspan x="390" y="270">- Languages ---------------------------------------------------</tspan><tspan x="390" y="290" class="cc">. </tspan><tspan class="key">By Code</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">Vue 41%, Python 24%, JavaScript 17%</tspan><tspan x="390" y="310" class="cc">. </tspan><tspan class="key">By Repo</tspan><tspan>:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">HTML x3, JavaScript x3, Python x2, Vue x2</tspan><tspan x="390" y="330" class="cc">.</tspan><tspan x="390" y="350">- Contact -----------------------------------------------------</tspan><tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Website</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">www.jiangyijiu.cn</tspan><tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Email</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">15580719875@163.com</tspan><tspan x="390" y="410" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan>:</tspan><tspan class="cc"> ............................................... </tspan><tspan class="value">ACYok</tspan><tspan x="390" y="430" class="cc">. </tspan><tspan class="key">CSDN</tspan><tspan>:</tspan><tspan class="cc"> ................................................ </tspan><tspan class="value">yok714</tspan><tspan x="390" y="450" class="cc">.</tspan><tspan x="390" y="470">- GitHub Stats ------------------------------------------------</tspan><tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan>:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">10</tspan><tspan> | </tspan><tspan class="key">Stars</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">0</tspan><tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Commits</tspan><tspan>:</tspan><tspan class="cc"> ....... </tspan><tspan class="value">330</tspan><tspan> | </tspan><tspan class="key">Followers</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">0</tspan><tspan x="390" y="530" class="cc">. </tspan><tspan class="key">Forks</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">0</tspan><tspan> | </tspan><tspan class="key">Following</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">0</tspan></text>
+</svg>
